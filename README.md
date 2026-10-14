@@ -1,4 +1,4 @@
-# Galaxy Checkout Fixer 🚀
+# Galaxy Checkout Fixer
 
 Solução definitiva para o erro impeditivo de compras na Samsung Galaxy Store em jogos como **Genshin Impact**, **Roblox**, **Honkai: Star Rail** e outros aplicativos.
 
