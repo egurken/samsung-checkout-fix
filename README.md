@@ -85,7 +85,7 @@ Se preferir usar um aplicativo de gerenciamento de rede no Android:
 
 ---
 
-### Método 4: Usando o aoo que disponibilizei para Windows
+### Método 4: Usando o app que disponibilizei para Windows
 
 Para quem prefere uma ferramenta pronta no computador com ativação em um clique via cabo USB:
 
